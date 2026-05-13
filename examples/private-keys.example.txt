@@ -1,0 +1,2 @@
+# Example only. Put local test keys in secrets/private-keys.txt.
+# Do not commit real private keys.

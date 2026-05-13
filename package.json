@@ -1,0 +1,41 @@
+{
+  "name": "arc-developer-lab",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A clean Arc Testnet developer lab for verified contracts, native USDC orders, ERC-8004 agents, ERC-8183 jobs, and Circle App Kit experiments.",
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "wallet": "node scripts/wallet.mjs",
+    "deploy": "npm run compile && node scripts/deploy.mjs",
+    "verify:contract": "npm run compile && node scripts/verify-contract.mjs",
+    "send:test": "npm run compile && node scripts/send-test-payment.mjs",
+    "orders:smoke": "node scripts/order-smoke.mjs",
+    "appkit:status": "node scripts/appkit-status.mjs",
+    "swap:simple": "node scripts/swap-simple.mjs",
+    "agent:register": "node scripts/register-independent-erc8004-agents.mjs --dry-run",
+    "job:run": "node scripts/run-independent-erc8183-jobs.mjs --dry-run",
+    "events:snapshot": "node scripts/daily-interaction-event-snapshot.mjs",
+    "asset:queue": "node scripts/standards-asset-queue.mjs --dry-run",
+    "dev": "npm run compile && vite web --host 0.0.0.0 --port 5173",
+    "build": "npm run compile && vite build web --outDir ../dist",
+    "server": "node server/index.mjs",
+    "start": "npm run build && node server/index.mjs",
+    "preview": "vite preview web --host 0.0.0.0 --port 4173 --strictPort"
+  },
+  "dependencies": {
+    "@circle-fin/adapter-viem-v2": "latest",
+    "@circle-fin/app-kit": "latest",
+    "@vitejs/plugin-react": "latest",
+    "better-sqlite3": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "solc": "0.8.24",
+    "viem": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}

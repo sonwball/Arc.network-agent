@@ -1,0 +1,31 @@
+# dependencies and builds
+node_modules/
+dist/
+artifacts/
+web/src/generated/
+
+# local config and secrets
+.env
+.env.*
+!.env.example
+.wallet_private_key
+secrets/
+*.pem
+*.key
+
+# private runtime state
+data/
+deployments/
+reports/
+logs/
+generated/
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+*.pid
+
+# editor/system files
+.DS_Store
+Thumbs.db
+*.swp
